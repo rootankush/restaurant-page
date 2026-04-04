@@ -1,0 +1,31 @@
+.headerText {
+	margin: 5rem;
+	text-align: center;
+	font-family: mainFont;
+	color: white;
+}
+
+.cardBar {
+	display: flex;
+	justify-content: center;
+	gap: 6rem;
+}
+
+.card {
+	text-align: center;
+	border: 1px solid orange;
+	border-radius: 1rem;
+	padding: 1rem;
+}
+
+.cardImg {
+	height: 22rem;
+	width: 20rem;
+	border-radius: 1rem;
+}
+
+.cardText {
+	font-family: mainFont;
+	font-size: 1.5rem;
+	white-space: pre-line;
+}

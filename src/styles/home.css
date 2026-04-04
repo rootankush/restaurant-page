@@ -1,0 +1,25 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.homePageDiv {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.homePageContent {
+	color: white;
+	margin: 2rem 0rem 0 0;
+	font-family: mainFont;
+	font-size: 4rem;
+	white-space: pre-line;
+	text-align: center;
+}
+
+.homePageImage {
+	height: 25rem;
+	filter: drop-shadow(0 0 30rem rgba(255, 100, 0, 0.2));
+}

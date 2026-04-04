@@ -1,0 +1,25 @@
+.aboutPageDiv {
+	height: 75vh;
+	text-align: center;
+}
+
+.aboutPagePara {
+	font-family: mainFont;
+	font-size: 1.7rem;
+	white-space: pre-line;
+}
+
+.aboutPageContact {
+	font-family: footerFont;
+	font-size: 1rem;
+	white-space: pre-line;
+	text-align: end;
+	margin: 5rem 5rem 0 0;
+}
+
+.aboutPageImg {
+	border: 0.1rem solid white;
+	border-radius: 1rem;
+	padding: 1rem;
+	width: 40rem;
+}
