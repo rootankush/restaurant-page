@@ -3,7 +3,7 @@ import { loadHome } from "./home.js";
 import { loadMenu } from "./menu.js";
 import { loadAbout } from "./about.js";
 
-loadAbout();
+loadHome();
 
 const contentDiv = document.getElementById("content");
 const homeButton = document.getElementById("home-btn");
